@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Gecici buffer klasorleri (yayin kayit parcalari)
+temp_buffer_*/
+*.ts
+*.part
+
+# Uretilen klipler
+klipler/
+*.mp4
+
+# Loglar
+*.log
+bot_log.txt
+
+# Kisisel ayarlar
+cookies.txt
+*.cookies
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

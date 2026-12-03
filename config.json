@@ -1,0 +1,20 @@
+{
+    "yayincilar": [
+        "maj3r"
+    ],
+    "yt_dlp_bin": "yt-dlp",
+    "ffmpeg_yolu": "C:\\Users\\HP\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.1-full_build\\bin\\ffmpeg.exe",
+    "segment_suresi_sn": 2,
+    "segment_wrap": 30,
+    "klipler_klasoru": "klipler",
+    "referans_pencere_sn": 60,
+    "kisa_pencere_sn": 5,
+    "tetik_carpani": 3.0,
+    "bitis_carpani": 1.5,
+    "geri_sarma_sn": 20,
+    "max_klip_suresi_sn": 90,
+    "min_klip_suresi_sn": 8,
+    "min_mesaj_esigi": 6,
+    "log_seviyesi": "INFO",
+    "es_zamanli_render": 1
+}
